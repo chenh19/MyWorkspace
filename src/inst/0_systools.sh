@@ -50,7 +50,7 @@ sudo apt autoremove -y
 
 # install apps (apt)
 
-  sudo apt install micro fastfetch default-jre default-jdk pkexec systemd-timesyncd ufw seahorse tree plymouth-themes solaar ttf-mscorefonts-installer krita krita-l10n inkscape kdenlive vlc -y
+  sudo apt install openssh-server micro fastfetch default-jre default-jdk pkexec systemd-timesyncd ufw seahorse tree plymouth-themes solaar ttf-mscorefonts-installer krita krita-l10n inkscape kdenlive vlc -y
   
 # install apps (source list)
   
@@ -185,6 +185,7 @@ sudo apt autoremove -y
 
   ## enable firewall
   sudo ufw enable
+  sudo ufw allow ssh
 
   ## chrome as default
   kwriteconfig6 --file ~/.config/kdeglobals --group General --key BrowserApplication --type string "google-chrome.desktop"
