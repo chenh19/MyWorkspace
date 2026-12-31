@@ -15,7 +15,7 @@ sudo desktop-file-edit \
     --set-name 'Roblox' --set-key 'Name[en_US]' --set-value 'Roblox' --set-key 'Name[zh_CN]' --set-value 'Roblox' \
     --set-comment 'Vinegar Sober Roblox Client' --set-key 'Comment[en_US]' --set-value 'Vinegar Sober Roblox Client' --set-key 'Comment[zh_CN]' --set-value 'Roblox客户端' \
     --set-generic-name 'Vinegar Sober Roblox Client' --set-key 'GenericName[en_US]' --set-value 'Vinegar Sober Roblox Client' --set-key 'GenericName[zh_CN]' --set-value 'Roblox客户端' \
-    --set-key 'Exec' --set-value 'flatpak run org.vinegarhq.Sober' \
+    --set-key 'Exec' --set-value '/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=sober --file-forwarding org.vinegarhq.Sober -- @@u %u @@' \
     --set-icon '/opt/icon/roblox.png' \
     --set-key 'Type' --set-value 'Application' \
     --set-key 'StartupNotify' --set-value 'false' \
